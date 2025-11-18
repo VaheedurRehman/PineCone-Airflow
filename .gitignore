@@ -1,0 +1,17 @@
+logs/
+__pycache__/
+*.pyc
+airflow.db
+*.pid
+.dag_dependencies.json
+.dags.test.tmp/
+.vscode/
+.DS_Store
+.env
+.env.*
+data/
+reports/
+include/__pycache__/
+dags/__pycache__/
+plugins/__pycache__/
+.ipynb_checkpoints/
